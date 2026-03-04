@@ -1,0 +1,623 @@
+{
+  "schema_version": 1,
+  "player_stats": {
+    "last_balance_snapshot": {
+      "timestamp_utc": "2026-03-04T11:47:11Z",
+      "message_id": "1478720574703534132",
+      "channel_id": "1478638019643834371",
+      "guild_id": "",
+      "title": "",
+      "author_name": "",
+      "description": "",
+      "cash": 5572173,
+      "bank_current": 0,
+      "bank_max": 140000,
+      "parsed_lines": [
+        {
+          "line": "-# Global Rank: #350,158",
+          "values": [
+            350158
+          ]
+        },
+        {
+          "line": "<:Coin:1105833876032606350> 5,572,173",
+          "values": [
+            5572173
+          ]
+        },
+        {
+          "line": "<:Bank:1070046716096688218> 0 / 140,000",
+          "values": [
+            0,
+            140000
+          ]
+        },
+        {
+          "line": "<:SkinFragments:1060272407471984710> 0",
+          "values": [
+            0
+          ]
+        },
+        {
+          "line": "<:FishToken:1157677856596435086> 0",
+          "values": [
+            0
+          ]
+        },
+        {
+          "line": "<a:GemsAnimated:1123688361765372058> [0](https://dankmemer.lol/store)",
+          "values": [
+            0
+          ]
+        }
+      ]
+    },
+    "last_inventory_snapshot": {
+      "timestamp_utc": "2026-03-04T11:47:06Z",
+      "channel_id": "1478638019643834371",
+      "guild_id": "1478638019643834368",
+      "command_message_id": "1478720531099549831",
+      "reply_message_id": "1478720532344995922",
+      "total_pages_collected": 3,
+      "pages": [
+        {
+          "page": 1,
+          "total_pages": 3,
+          "items": [
+            {
+              "name": "Adventure Ticket",
+              "count": 2,
+              "raw_line": "**<:AdventureTicket:934112100970807336> Adventure Ticket** ─ 2"
+            },
+            {
+              "name": "Ant",
+              "count": 9,
+              "raw_line": "**<:Ant:864220608865763378> Ant** ─ 9"
+            },
+            {
+              "name": "Anti-Rob Pack",
+              "count": 1,
+              "raw_line": "**<:AntiRobPack:873172443462791200> Anti-Rob Pack** ─ 1"
+            },
+            {
+              "name": "Apple",
+              "count": 2,
+              "raw_line": "**<:Apple:887000049266069575> Apple** ─ 2"
+            },
+            {
+              "name": "Barrel of Sludge",
+              "count": 1,
+              "raw_line": "**<a:BarrelofSludgeIS:1435618529213812746> Barrel of Sludge** ─ 1"
+            },
+            {
+              "name": "Bottle of Whiskey",
+              "count": 1,
+              "raw_line": "**<:BottleOfWhiskey:978747427983085700> Bottle of Whiskey** ─ 1"
+            },
+            {
+              "name": "Broom",
+              "count": 1,
+              "raw_line": "**<:Broom:892546413773344889> Broom** ─ 1"
+            },
+            {
+              "name": "Camera",
+              "count": 1,
+              "raw_line": "**<:Camera:903730591294439496> Camera** ─ 1"
+            }
+          ]
+        },
+        {
+          "page": 2,
+          "total_pages": 3,
+          "items": [
+            {
+              "name": "Cell Phone",
+              "count": 1,
+              "raw_line": "**<:phone:830509316632346625> Cell Phone** ─ 1"
+            },
+            {
+              "name": "Cookie",
+              "count": 2,
+              "raw_line": "**<:Cookie:981318260463136778> Cookie** ─ 2"
+            },
+            {
+              "name": "Daily Box",
+              "count": 1,
+              "raw_line": "**<a:DailyBoxClosed:861390900219478037> Daily Box** ─ 1"
+            },
+            {
+              "name": "Fossil",
+              "count": 1,
+              "raw_line": "**<:Fossil:921790077393338378> Fossil** ─ 1"
+            },
+            {
+              "name": "Grind Pack",
+              "count": 1,
+              "raw_line": "**<:GrindPack:873172443685064744> Grind Pack** ─ 1"
+            },
+            {
+              "name": "Hunting Rifle",
+              "count": 20,
+              "raw_line": "**<:LowRifle:868286178070261760> Hunting Rifle** ─ 20"
+            },
+            {
+              "name": "Life Saver",
+              "count": 54,
+              "raw_line": "**<a:LifeSaver:935147848977219635> Life Saver** ─ 54"
+            },
+            {
+              "name": "Lucky Horseshoe",
+              "count": 1,
+              "raw_line": "**<:LuckyHorseshoe:986396363707281468> Lucky Horseshoe** ─ 1"
+            }
+          ]
+        },
+        {
+          "page": 3,
+          "total_pages": 3,
+          "items": [
+            {
+              "name": "New Player Pack",
+              "count": 2,
+              "raw_line": "**<:NewPlayerPack:873172443529891871> New Player Pack** ─ 2"
+            },
+            {
+              "name": "Padlock",
+              "count": 3,
+              "raw_line": "**<:padlock:830509316900651059> Padlock** ─ 3"
+            },
+            {
+              "name": "Potato Seeds",
+              "count": 2,
+              "raw_line": "**<:PotatoCrate:997302171110481960> Potato Seeds** ─ 2"
+            },
+            {
+              "name": "Rabbit",
+              "count": 1,
+              "raw_line": "**<:Rabbit:1166914475614539777> Rabbit** ─ 1"
+            },
+            {
+              "name": "Shovel",
+              "count": 20,
+              "raw_line": "**<:IronShovel:868263822035669002> Shovel** ─ 20"
+            },
+            {
+              "name": "Stickbug",
+              "count": 2,
+              "raw_line": "**<a:StickBug:864568819795755038> Stickbug** ─ 2"
+            },
+            {
+              "name": "Vacuum",
+              "count": 1,
+              "raw_line": "**<:Vacuum:892807936949235732> Vacuum** ─ 1"
+            },
+            {
+              "name": "Worm",
+              "count": 5,
+              "raw_line": "**<:Worm:864261394920898600> Worm** ─ 5"
+            }
+          ]
+        }
+      ],
+      "item_totals": {
+        "Adventure Ticket": 2,
+        "Ant": 9,
+        "Anti-Rob Pack": 1,
+        "Apple": 2,
+        "Barrel of Sludge": 1,
+        "Bottle of Whiskey": 1,
+        "Broom": 1,
+        "Camera": 1,
+        "Cell Phone": 1,
+        "Cookie": 2,
+        "Daily Box": 1,
+        "Fossil": 1,
+        "Grind Pack": 1,
+        "Hunting Rifle": 20,
+        "Life Saver": 54,
+        "Lucky Horseshoe": 1,
+        "New Player Pack": 2,
+        "Padlock": 3,
+        "Potato Seeds": 2,
+        "Rabbit": 1,
+        "Shovel": 20,
+        "Stickbug": 2,
+        "Vacuum": 1,
+        "Worm": 5
+      }
+    },
+    "last_prestige_snapshot": {
+      "timestamp_utc": "2026-03-04T11:47:16Z",
+      "channel_id": "1478638019643834371",
+      "command_message_id": "1478720597188935781",
+      "reply_message_id": "1478720597969207519",
+      "title": "Prestige 1 Requirements",
+      "footer": "Imagine thinking you can prestige already LOL",
+      "requirements": [
+        {
+          "name": "Pocket Balance",
+          "current": 5572173,
+          "required": 28500000,
+          "percent": 20
+        },
+        {
+          "name": "Level Required",
+          "current": 9,
+          "required": 85,
+          "percent": 11
+        }
+      ]
+    },
+    "last_omega_snapshot": {
+      "timestamp_utc": "2026-03-04T11:48:10Z",
+      "channel_id": "1478638019643834371",
+      "guild_id": "1478638019643834368",
+      "command_message_id": "1478720630609150053",
+      "reply_message_id": "1478720632131686510",
+      "total_pages_collected": 17,
+      "pages": [
+        {
+          "page": 1,
+          "total_pages": 17,
+          "level": "Omega 1",
+          "requirements": [
+            "Prestige 2",
+            "⏣ 150,000,000"
+          ],
+          "cost": [
+            "Nearly Everything"
+          ],
+          "raw_text": [
+            "### Omega Shop\n-# Only available to users who have advanced their Omega level.",
+            "**<a:Omega1:901598549622538260> Omega 1**\n-# Buying Omega level means losing nearly everything you've ever earned in the currency system (coins, experience, and even prestige) in exchange for upgrading your status. Things you won't lose: Your items, your pet(s) or any of their stats, daily streak, number of commands ran, your settings, marriage and friends",
+            "**Requirements**:\n- <:prestige2:573151063218323496> Prestige 2\n- ⏣ 150,000,000\n\n**Cost**:\n- Nearly Everything",
+            "-# Page 1 of 17"
+          ]
+        },
+        {
+          "page": 2,
+          "total_pages": 17,
+          "level": "",
+          "requirements": [
+            "Omega 1"
+          ],
+          "cost": [
+            "225 Skin Fragments"
+          ],
+          "raw_text": [
+            "### Omega Shop\n-# Only available to users who have advanced their Omega level.",
+            "**<:eatenapple:1070264865438052382> Eaten Variant Skin**\n-# Random skin rotates daily at <t:1772668800:t>, this is 10% cheaper than skins in </shop view:1011560371267579937>",
+            "**Requirements**:\n- <a:Omega1:901598549622538260> Omega 1\n\n**Cost**:\n- 225 <:SkinFragments:1060272407471984710> Skin Fragments",
+            "-# Page 2 of 17"
+          ]
+        },
+        {
+          "page": 3,
+          "total_pages": 17,
+          "level": "",
+          "requirements": [
+            "Omega 5"
+          ],
+          "cost": [
+            "1,000 Skin Fragments"
+          ],
+          "raw_text": [
+            "### Omega Shop\n-# Only available to users who have advanced their Omega level.",
+            "**<:fight:860196324570038302> Omega Skin for Fight Frame**\n-# Random omega skin rotates daily at <t:1772668800:t>",
+            "**Requirements**:\n- <a:Omega5:901598555414872064> Omega 5\n\n**Cost**:\n- 1,000 <:SkinFragments:1060272407471984710> Skin Fragments",
+            "-# Page 3 of 17"
+          ]
+        },
+        {
+          "page": 4,
+          "total_pages": 17,
+          "level": "",
+          "requirements": [
+            "Omega 12"
+          ],
+          "cost": [
+            "⏣ 100,000,000"
+          ],
+          "raw_text": [
+            "### Omega Shop\n-# Only available to users who have advanced their Omega level.",
+            "**<a:omegaBucket:1197135950304780409> Omega Bucket**\n-# Omega bucket, 100 slots.",
+            "**Requirements**:\n- <a:Omega10:901598556790587453> Omega 12\n\n**Cost**:\n- ⏣ 100,000,000",
+            "-# Page 4 of 17"
+          ]
+        },
+        {
+          "page": 5,
+          "total_pages": 17,
+          "level": "",
+          "requirements": [
+            "Omega 40"
+          ],
+          "cost": [
+            "⏣ 69"
+          ],
+          "raw_text": [
+            "### Omega Shop\n-# Only available to users who have advanced their Omega level.",
+            "**'Edging 50' Title**\n-# Random title rotates daily at <t:1772668800:t>",
+            "**Requirements**:\n- <a:omega40:1195438566193516724> Omega 40\n\n**Cost**:\n- ⏣ 69",
+            "-# Page 5 of 17"
+          ]
+        },
+        {
+          "page": 6,
+          "total_pages": 17,
+          "level": "",
+          "requirements": [
+            "Omega 5"
+          ],
+          "cost": [
+            "⏣ 11,000,000"
+          ],
+          "raw_text": [
+            "### Omega Shop\n-# Only available to users who have advanced their Omega level.",
+            "**1 <:CoinVoucher:1013966592352202834> Coin Voucher**\n-# Sometimes you need an item to turn into coins. This is that item, duh.",
+            "**Requirements**:\n- <a:Omega5:901598555414872064> Omega 5\n\n**Cost**:\n- ⏣ 11,000,000",
+            "-# Page 6 of 17"
+          ]
+        },
+        {
+          "page": 7,
+          "total_pages": 17,
+          "level": "",
+          "requirements": [
+            "Omega 1"
+          ],
+          "cost": [
+            "⏣ 20,000,000"
+          ],
+          "raw_text": [
+            "### Omega Shop\n-# Only available to users who have advanced their Omega level.",
+            "**Reset Bundles**\n-# Reset all your bundles. You will not keep Collector's Badge if you have one, as the badge is upkeep required. Do this to farm bundle boxes again.",
+            "**Requirements**:\n- <a:Omega1:901598549622538260> Omega 1\n\n**Cost**:\n- ⏣ 20,000,000",
+            "-# Page 7 of 17"
+          ]
+        },
+        {
+          "page": 8,
+          "total_pages": 17,
+          "level": "",
+          "requirements": [
+            "Omega 10",
+            "Prestige 5 *Active* Pet"
+          ],
+          "cost": [
+            "*Active* Pet Sacrifice",
+            "3 days"
+          ],
+          "raw_text": [
+            "### Omega Shop\n-# Only available to users who have advanced their Omega level.",
+            "**1 <a:BadoszCard2:931295850292989973> Enchanted Badosz's Card**\n-# Badosz only gives these out in exchange for sacrificial ceremonies involving pets going bye-bye",
+            "**Requirements**:\n- <a:Omega10:901598556790587453> Omega 10\n- <:prestige5:573150913800175626> Prestige 5 *Active* Pet\n\n**Cost**:\n- *Active* Pet Sacrifice\n\n**Cooldown**:\n- 3 days",
+            "-# Page 8 of 17"
+          ]
+        },
+        {
+          "page": 9,
+          "total_pages": 17,
+          "level": "",
+          "requirements": [
+            "Omega 15"
+          ],
+          "cost": [
+            "⏣ 50,000,000",
+            "4 weeks and 2 days"
+          ],
+          "raw_text": [
+            "### Omega Shop\n-# Only available to users who have advanced their Omega level.",
+            "**+25 Vote Levels**\n-# Go up 25 vote levels instantly, this only works once per 30 days.",
+            "**Requirements**:\n- <a:Omega15:901598556543144076> Omega 15\n\n**Cost**:\n- ⏣ 50,000,000\n\n**Cooldown**:\n- 4 weeks and 2 days",
+            "-# Page 9 of 17"
+          ]
+        },
+        {
+          "page": 10,
+          "total_pages": 17,
+          "level": "",
+          "requirements": [
+            "Omega 25"
+          ],
+          "cost": [
+            "⏣ 35,000,000",
+            "1 week"
+          ],
+          "raw_text": [
+            "### Omega Shop\n-# Only available to users who have advanced their Omega level.",
+            "**2.00x Global XP Boost for 30m**\n-# 2x Global XP boost for everyone with a custom message. You can do this once per 7 days.",
+            "**Requirements**:\n- <a:Omega25:901598557059047484> Omega 25\n\n**Cost**:\n- ⏣ 35,000,000\n\n**Cooldown**:\n- 1 week",
+            "-# Page 10 of 17"
+          ]
+        },
+        {
+          "page": 11,
+          "total_pages": 17,
+          "level": "",
+          "requirements": [
+            "Omega 3"
+          ],
+          "cost": [
+            "⏣ 1,000,000",
+            "1 day"
+          ],
+          "raw_text": [
+            "### Omega Shop\n-# Only available to users who have advanced their Omega level.",
+            "**Instantly Finish Ongoing Crafts**\n-# Instantly finish all your crafts. You can do this once per 24 hours.",
+            "**Requirements**:\n- <a:Omega3:901598555028983859> Omega 3\n\n**Cost**:\n- ⏣ 1,000,000\n\n**Cooldown**:\n- 1 day",
+            "-# Page 11 of 17"
+          ]
+        },
+        {
+          "page": 12,
+          "total_pages": 17,
+          "level": "",
+          "requirements": [
+            "Omega 3"
+          ],
+          "cost": [
+            "⏣ 1,000,000",
+            "1 day"
+          ],
+          "raw_text": [
+            "### Omega Shop\n-# Only available to users who have advanced their Omega level.",
+            "**Instantly Grow Plants**\n-# Instantly grow all your plants. You can do this once per 24 hours.",
+            "**Requirements**:\n- <a:Omega3:901598555028983859> Omega 3\n\n**Cost**:\n- ⏣ 1,000,000\n\n**Cooldown**:\n- 1 day",
+            "-# Page 12 of 17"
+          ]
+        },
+        {
+          "page": 13,
+          "total_pages": 17,
+          "level": "",
+          "requirements": [
+            "Omega 1"
+          ],
+          "cost": [
+            "100",
+            "1 day"
+          ],
+          "raw_text": [
+            "### Omega Shop\n-# Only available to users who have advanced their Omega level.",
+            "**1 <a:OmegaBaitFBE:1361794958922743969> Omega Bait**\n-# Bait that helps catch variant fish. Can buy one per day.",
+            "**Requirements**:\n- <a:Omega1:901598549622538260> Omega 1\n\n**Cost**:\n- <:FishToken:1157677856596435086> 100\n\n**Cooldown**:\n- 1 day",
+            "-# Page 13 of 17"
+          ]
+        },
+        {
+          "page": 14,
+          "total_pages": 17,
+          "level": "",
+          "requirements": [
+            "Omega 30"
+          ],
+          "cost": [
+            "⏣ 25,000,000",
+            "2 days"
+          ],
+          "raw_text": [
+            "### Omega Shop\n-# Only available to users who have advanced their Omega level.",
+            "**1 <a:OmegaLootboxIT:1361794438933909817> Omega Box**\n-# Lootbox containing omega cosmetics and fish gear from previous omega levels. Can buy one per 2 days.",
+            "**Requirements**:\n- <a:omega30:1195438561814659102> Omega 30\n\n**Cost**:\n- ⏣ 25,000,000\n\n**Cooldown**:\n- 2 days",
+            "-# Page 14 of 17"
+          ]
+        },
+        {
+          "page": 15,
+          "total_pages": 17,
+          "level": "",
+          "requirements": [
+            "Omega 25"
+          ],
+          "cost": [
+            "1,000",
+            "1 week"
+          ],
+          "raw_text": [
+            "### Omega Shop\n-# Only available to users who have advanced their Omega level.",
+            "**⏣ 75,000,000**\n-# Turn in 1000 fish tokens for 75,000,000 coins. Can do this once per week.",
+            "**Requirements**:\n- <a:Omega25:901598557059047484> Omega 25\n\n**Cost**:\n- <:FishToken:1157677856596435086> 1,000\n\n**Cooldown**:\n- 1 week",
+            "-# Page 15 of 17"
+          ]
+        },
+        {
+          "page": 16,
+          "total_pages": 17,
+          "level": "",
+          "requirements": [
+            "Omega 1"
+          ],
+          "cost": [
+            "⏣ 5,000,000",
+            "2 weeks"
+          ],
+          "raw_text": [
+            "### Omega Shop\n-# Only available to users who have advanced their Omega level.",
+            "**+25% Global Luck Boost for 30m**\n-# Global Luck boost for everyone with a custom message. You can do this once per 14 days.",
+            "**Requirements**:\n- <a:Omega1:901598549622538260> Omega 1\n\n**Cost**:\n- ⏣ 5,000,000\n\n**Cooldown**:\n- 2 weeks",
+            "-# Page 16 of 17"
+          ]
+        },
+        {
+          "page": 17,
+          "total_pages": 17,
+          "level": "",
+          "requirements": [
+            "Omega 15"
+          ],
+          "cost": [
+            "5,000"
+          ],
+          "raw_text": [
+            "### Omega Shop\n-# Only available to users who have advanced their Omega level.",
+            "**Omega Door Style**\n-# Random omega pet room style rotates daily at <t:1772668800:t>",
+            "**Requirements**:\n- <a:Omega15:901598556543144076> Omega 15\n\n**Cost**:\n- <:SkinFragments:1060272407471984710> 5,000",
+            "-# Page 17 of 17"
+          ]
+        }
+      ]
+    },
+    "derived": {
+      "life_saver_count": 54
+    },
+    "last_refresh_utc": "2026-03-04T12:19:58.201Z"
+  },
+  "earning_state": {
+    "command_last_run": {
+      "pls highlow": "2026-03-04T12:20:01.428Z",
+      "pls beg": "2026-03-04T12:17:30.928Z",
+      "pls search": "2026-03-04T12:20:04.968Z",
+      "pls work shift": "2026-03-04T12:14:14.777Z",
+      "pls crime": "2026-03-04T12:17:30.929Z",
+      "pls hunt": "2026-03-04T12:17:30.928Z",
+      "pls dig": "2026-03-04T12:20:02.143Z"
+    },
+    "command_next_eligible_at": {
+      "pls highlow": "2026-03-04T12:20:21.932Z",
+      "pls beg": "2026-03-04T12:17:33.955Z",
+      "pls search": "2026-03-04T12:20:31.614Z",
+      "pls work shift": "2026-03-04T12:14:20.754Z",
+      "pls crime": "2026-03-04T12:18:13.219Z",
+      "pls hunt": "2026-03-04T12:18:04.159Z",
+      "pls dig": "2026-03-04T12:20:03.267Z"
+    },
+    "command_failures": {},
+    "daily_last_claim_date": "2026-03-04",
+    "lifesaver_checks": [
+      "2026-03-04T10:52:02.363680+00:00",
+      "2026-03-04T11:45:53.178603+00:00"
+    ],
+    "market_checks": [
+      "2026-03-04T11:45:53.178603+00:00"
+    ],
+    "today_runtime_budget_seconds": 20731,
+    "today_sessions": [
+      {
+        "id": "2026-03-04-s1",
+        "start_local": "2026-03-04T10:09:41+08:00",
+        "end_local": "2026-03-04T11:49:24+08:00",
+        "completed": true,
+        "started_at_utc": null,
+        "ended_at_utc": "2026-03-04T10:52:02.363522+00:00"
+      },
+      {
+        "id": "2026-03-04-s2",
+        "start_local": "2026-03-04T14:21:09+08:00",
+        "end_local": "2026-03-04T16:27:52+08:00",
+        "completed": true,
+        "started_at_utc": null,
+        "ended_at_utc": "2026-03-04T10:52:02.363540+00:00"
+      },
+      {
+        "id": "2026-03-04-s3",
+        "start_local": "2026-03-04T18:58:27+08:00",
+        "end_local": "2026-03-04T20:57:30+08:00",
+        "completed": false,
+        "started_at_utc": "2026-03-04T10:59:01.957708+00:00",
+        "ended_at_utc": null
+      }
+    ],
+    "planned_for_date": "2026-03-04"
+  }
+}

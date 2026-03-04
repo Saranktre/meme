@@ -1,0 +1,22 @@
+{
+  "timestamp_utc": "2026-03-04T11:47:16Z",
+  "channel_id": "1478638019643834371",
+  "command_message_id": "1478720597188935781",
+  "reply_message_id": "1478720597969207519",
+  "title": "Prestige 1 Requirements",
+  "footer": "Imagine thinking you can prestige already LOL",
+  "requirements": [
+    {
+      "name": "Pocket Balance",
+      "current": 5572173,
+      "required": 28500000,
+      "percent": 20
+    },
+    {
+      "name": "Level Required",
+      "current": 9,
+      "required": 85,
+      "percent": 11
+    }
+  ]
+}

@@ -1,0 +1,2753 @@
+{
+  "generated_at_utc": "2026-03-04T06:07:43.094656+00:00",
+  "source_decisions": [
+    {
+      "entity_type": "command",
+      "entity_name": "8ball",
+      "field": "core_fields",
+      "primary_source": "https://dank-memer.fandom.com/wiki/8ball",
+      "crosscheck_source": "https://dankmemer.lol/commands",
+      "result": "name_not_found_on_official_commands_page"
+    },
+    {
+      "entity_type": "command",
+      "entity_name": "Achievements",
+      "field": "core_fields",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Achievements",
+      "crosscheck_source": "https://dankmemer.lol/commands",
+      "result": "name_not_found_on_official_commands_page"
+    },
+    {
+      "entity_type": "command",
+      "entity_name": "Advancements",
+      "field": "core_fields",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Advancements",
+      "crosscheck_source": "https://dankmemer.lol/commands",
+      "result": "name_not_found_on_official_commands_page"
+    },
+    {
+      "entity_type": "command",
+      "entity_name": "Adventure",
+      "field": "core_fields",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Adventure",
+      "crosscheck_source": "https://dankmemer.lol/commands",
+      "result": "name_not_found_on_official_commands_page"
+    },
+    {
+      "entity_type": "command",
+      "entity_name": "Alert",
+      "field": "core_fields",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Alert",
+      "crosscheck_source": "https://dankmemer.lol/commands",
+      "result": "name_not_found_on_official_commands_page"
+    },
+    {
+      "entity_type": "command",
+      "entity_name": "Animals",
+      "field": "core_fields",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Animals",
+      "crosscheck_source": "https://dankmemer.lol/commands",
+      "result": "name_not_found_on_official_commands_page"
+    },
+    {
+      "entity_type": "command",
+      "entity_name": "Audit",
+      "field": "core_fields",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Audit",
+      "crosscheck_source": "https://dankmemer.lol/commands",
+      "result": "name_not_found_on_official_commands_page"
+    },
+    {
+      "entity_type": "command",
+      "entity_name": "Automeme",
+      "field": "core_fields",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Automeme",
+      "crosscheck_source": "https://dankmemer.lol/commands",
+      "result": "name_not_found_on_official_commands_page"
+    },
+    {
+      "entity_type": "command",
+      "entity_name": "Badges",
+      "field": "core_fields",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Badges",
+      "crosscheck_source": "https://dankmemer.lol/commands",
+      "result": "name_not_found_on_official_commands_page"
+    },
+    {
+      "entity_type": "command",
+      "entity_name": "Balance",
+      "field": "core_fields",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Balance",
+      "crosscheck_source": "https://dankmemer.lol/commands",
+      "result": "name_found_on_official_commands_page"
+    },
+    {
+      "entity_type": "command",
+      "entity_name": "Bankrob",
+      "field": "core_fields",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Bankrob",
+      "crosscheck_source": "https://dankmemer.lol/commands",
+      "result": "name_not_found_on_official_commands_page"
+    },
+    {
+      "entity_type": "command",
+      "entity_name": "Beg",
+      "field": "core_fields",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Beg",
+      "crosscheck_source": "https://dankmemer.lol/commands",
+      "result": "name_not_found_on_official_commands_page"
+    },
+    {
+      "entity_type": "command",
+      "entity_name": "Bundles",
+      "field": "core_fields",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Bundles",
+      "crosscheck_source": "https://dankmemer.lol/commands",
+      "result": "name_not_found_on_official_commands_page"
+    },
+    {
+      "entity_type": "command",
+      "entity_name": "Clap",
+      "field": "core_fields",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Clap",
+      "crosscheck_source": "https://dankmemer.lol/commands",
+      "result": "name_not_found_on_official_commands_page"
+    },
+    {
+      "entity_type": "command",
+      "entity_name": "Cointoss",
+      "field": "core_fields",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Cointoss",
+      "crosscheck_source": "https://dankmemer.lol/commands",
+      "result": "name_not_found_on_official_commands_page"
+    },
+    {
+      "entity_type": "command",
+      "entity_name": "Compare",
+      "field": "core_fields",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Compare",
+      "crosscheck_source": "https://dankmemer.lol/commands",
+      "result": "name_not_found_on_official_commands_page"
+    },
+    {
+      "entity_type": "command",
+      "entity_name": "Craft",
+      "field": "core_fields",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Craft",
+      "crosscheck_source": "https://dankmemer.lol/commands",
+      "result": "name_not_found_on_official_commands_page"
+    },
+    {
+      "entity_type": "command",
+      "entity_name": "Crime",
+      "field": "core_fields",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Crime",
+      "crosscheck_source": "https://dankmemer.lol/commands",
+      "result": "name_not_found_on_official_commands_page"
+    },
+    {
+      "entity_type": "command",
+      "entity_name": "Currencylog",
+      "field": "core_fields",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Currencylog",
+      "crosscheck_source": "https://dankmemer.lol/commands",
+      "result": "name_not_found_on_official_commands_page"
+    },
+    {
+      "entity_type": "command",
+      "entity_name": "Daily",
+      "field": "core_fields",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Daily",
+      "crosscheck_source": "https://dankmemer.lol/commands",
+      "result": "name_not_found_on_official_commands_page"
+    },
+    {
+      "entity_type": "command",
+      "entity_name": "Deposit",
+      "field": "core_fields",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Deposit",
+      "crosscheck_source": "https://dankmemer.lol/commands",
+      "result": "name_not_found_on_official_commands_page"
+    },
+    {
+      "entity_type": "command",
+      "entity_name": "Dig",
+      "field": "core_fields",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Dig",
+      "crosscheck_source": "https://dankmemer.lol/commands",
+      "result": "name_found_on_official_commands_page"
+    },
+    {
+      "entity_type": "command",
+      "entity_name": "Drops",
+      "field": "core_fields",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Drops",
+      "crosscheck_source": "https://dankmemer.lol/commands",
+      "result": "name_not_found_on_official_commands_page"
+    },
+    {
+      "entity_type": "command",
+      "entity_name": "Farm",
+      "field": "core_fields",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Farm",
+      "crosscheck_source": "https://dankmemer.lol/commands",
+      "result": "name_not_found_on_official_commands_page"
+    },
+    {
+      "entity_type": "command",
+      "entity_name": "Fight",
+      "field": "core_fields",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Fight",
+      "crosscheck_source": "https://dankmemer.lol/commands",
+      "result": "name_not_found_on_official_commands_page"
+    },
+    {
+      "entity_type": "command",
+      "entity_name": "Flow",
+      "field": "core_fields",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Flow",
+      "crosscheck_source": "https://dankmemer.lol/commands",
+      "result": "name_not_found_on_official_commands_page"
+    },
+    {
+      "entity_type": "command",
+      "entity_name": "Friends",
+      "field": "core_fields",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Friends",
+      "crosscheck_source": "https://dankmemer.lol/commands",
+      "result": "name_not_found_on_official_commands_page"
+    },
+    {
+      "entity_type": "command",
+      "entity_name": "Game",
+      "field": "core_fields",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Game",
+      "crosscheck_source": "https://dankmemer.lol/commands",
+      "result": "name_not_found_on_official_commands_page"
+    },
+    {
+      "entity_type": "command",
+      "entity_name": "Giveaway",
+      "field": "core_fields",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Giveaway",
+      "crosscheck_source": "https://dankmemer.lol/commands",
+      "result": "name_not_found_on_official_commands_page"
+    },
+    {
+      "entity_type": "command",
+      "entity_name": "Help",
+      "field": "core_fields",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Help",
+      "crosscheck_source": "https://dankmemer.lol/commands",
+      "result": "name_not_found_on_official_commands_page"
+    },
+    {
+      "entity_type": "command",
+      "entity_name": "Highlow",
+      "field": "core_fields",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Highlow",
+      "crosscheck_source": "https://dankmemer.lol/commands",
+      "result": "name_not_found_on_official_commands_page"
+    },
+    {
+      "entity_type": "command",
+      "entity_name": "Hunt",
+      "field": "core_fields",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Hunt",
+      "crosscheck_source": "https://dankmemer.lol/commands",
+      "result": "name_not_found_on_official_commands_page"
+    },
+    {
+      "entity_type": "command",
+      "entity_name": "Inventory",
+      "field": "core_fields",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Inventory",
+      "crosscheck_source": "https://dankmemer.lol/commands",
+      "result": "name_not_found_on_official_commands_page"
+    },
+    {
+      "entity_type": "command",
+      "entity_name": "Invite",
+      "field": "core_fields",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Invite",
+      "crosscheck_source": "https://dankmemer.lol/commands",
+      "result": "name_found_on_official_commands_page"
+    },
+    {
+      "entity_type": "command",
+      "entity_name": "Item",
+      "field": "core_fields",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Item",
+      "crosscheck_source": "https://dankmemer.lol/commands",
+      "result": "name_found_on_official_commands_page"
+    },
+    {
+      "entity_type": "command",
+      "entity_name": "Lottery",
+      "field": "core_fields",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Lottery",
+      "crosscheck_source": "https://dankmemer.lol/commands",
+      "result": "name_not_found_on_official_commands_page"
+    },
+    {
+      "entity_type": "command",
+      "entity_name": "Market",
+      "field": "core_fields",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Market",
+      "crosscheck_source": "https://dankmemer.lol/commands",
+      "result": "name_not_found_on_official_commands_page"
+    },
+    {
+      "entity_type": "command",
+      "entity_name": "Marriage",
+      "field": "core_fields",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Marriage",
+      "crosscheck_source": "https://dankmemer.lol/commands",
+      "result": "name_not_found_on_official_commands_page"
+    },
+    {
+      "entity_type": "command",
+      "entity_name": "Meme",
+      "field": "core_fields",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Meme",
+      "crosscheck_source": "https://dankmemer.lol/commands",
+      "result": "name_found_on_official_commands_page"
+    },
+    {
+      "entity_type": "command",
+      "entity_name": "Monthly",
+      "field": "core_fields",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Monthly",
+      "crosscheck_source": "https://dankmemer.lol/commands",
+      "result": "name_not_found_on_official_commands_page"
+    },
+    {
+      "entity_type": "command",
+      "entity_name": "Multipliers",
+      "field": "core_fields",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Multipliers",
+      "crosscheck_source": "https://dankmemer.lol/commands",
+      "result": "name_not_found_on_official_commands_page"
+    },
+    {
+      "entity_type": "command",
+      "entity_name": "Notifications",
+      "field": "core_fields",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Notifications",
+      "crosscheck_source": "https://dankmemer.lol/commands",
+      "result": "name_not_found_on_official_commands_page"
+    },
+    {
+      "entity_type": "command",
+      "entity_name": "Partners",
+      "field": "core_fields",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Partners",
+      "crosscheck_source": "https://dankmemer.lol/commands",
+      "result": "name_not_found_on_official_commands_page"
+    },
+    {
+      "entity_type": "command",
+      "entity_name": "Pets",
+      "field": "core_fields",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Pets",
+      "crosscheck_source": "https://dankmemer.lol/commands",
+      "result": "name_found_on_official_commands_page"
+    },
+    {
+      "entity_type": "command",
+      "entity_name": "Ping",
+      "field": "core_fields",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Ping",
+      "crosscheck_source": "https://dankmemer.lol/commands",
+      "result": "name_not_found_on_official_commands_page"
+    },
+    {
+      "entity_type": "command",
+      "entity_name": "Postmemes",
+      "field": "core_fields",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Postmemes",
+      "crosscheck_source": "https://dankmemer.lol/commands",
+      "result": "name_not_found_on_official_commands_page"
+    },
+    {
+      "entity_type": "command",
+      "entity_name": "Profile",
+      "field": "core_fields",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Profile",
+      "crosscheck_source": "https://dankmemer.lol/commands",
+      "result": "name_not_found_on_official_commands_page"
+    },
+    {
+      "entity_type": "command",
+      "entity_name": "Quests",
+      "field": "core_fields",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Quests",
+      "crosscheck_source": "https://dankmemer.lol/commands",
+      "result": "name_found_on_official_commands_page"
+    },
+    {
+      "entity_type": "command",
+      "entity_name": "Reminder",
+      "field": "core_fields",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Reminder",
+      "crosscheck_source": "https://dankmemer.lol/commands",
+      "result": "name_not_found_on_official_commands_page"
+    },
+    {
+      "entity_type": "command",
+      "entity_name": "Report",
+      "field": "core_fields",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Report",
+      "crosscheck_source": "https://dankmemer.lol/commands",
+      "result": "name_not_found_on_official_commands_page"
+    },
+    {
+      "entity_type": "command",
+      "entity_name": "Rob",
+      "field": "core_fields",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Rob",
+      "crosscheck_source": "https://dankmemer.lol/commands",
+      "result": "name_found_on_official_commands_page"
+    },
+    {
+      "entity_type": "command",
+      "entity_name": "Scratch",
+      "field": "core_fields",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Scratch",
+      "crosscheck_source": "https://dankmemer.lol/commands",
+      "result": "name_not_found_on_official_commands_page"
+    },
+    {
+      "entity_type": "command",
+      "entity_name": "Search",
+      "field": "core_fields",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Search",
+      "crosscheck_source": "https://dankmemer.lol/commands",
+      "result": "name_found_on_official_commands_page"
+    },
+    {
+      "entity_type": "command",
+      "entity_name": "Server Settings",
+      "field": "core_fields",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Server_Settings",
+      "crosscheck_source": "https://dankmemer.lol/commands",
+      "result": "name_not_found_on_official_commands_page"
+    },
+    {
+      "entity_type": "command",
+      "entity_name": "Settings",
+      "field": "core_fields",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Settings",
+      "crosscheck_source": "https://dankmemer.lol/commands",
+      "result": "name_not_found_on_official_commands_page"
+    },
+    {
+      "entity_type": "command",
+      "entity_name": "Shop",
+      "field": "core_fields",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Shop",
+      "crosscheck_source": "https://dankmemer.lol/commands",
+      "result": "name_not_found_on_official_commands_page"
+    },
+    {
+      "entity_type": "command",
+      "entity_name": "Showcase",
+      "field": "core_fields",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Showcase",
+      "crosscheck_source": "https://dankmemer.lol/commands",
+      "result": "name_not_found_on_official_commands_page"
+    },
+    {
+      "entity_type": "command",
+      "entity_name": "Skins",
+      "field": "core_fields",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Skins",
+      "crosscheck_source": "https://dankmemer.lol/commands",
+      "result": "name_not_found_on_official_commands_page"
+    },
+    {
+      "entity_type": "command",
+      "entity_name": "Stream",
+      "field": "core_fields",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Stream",
+      "crosscheck_source": "https://dankmemer.lol/commands",
+      "result": "name_not_found_on_official_commands_page"
+    },
+    {
+      "entity_type": "command",
+      "entity_name": "Taxcalc",
+      "field": "core_fields",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Taxcalc",
+      "crosscheck_source": "https://dankmemer.lol/commands",
+      "result": "name_not_found_on_official_commands_page"
+    },
+    {
+      "entity_type": "command",
+      "entity_name": "Tidy",
+      "field": "core_fields",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Tidy",
+      "crosscheck_source": "https://dankmemer.lol/commands",
+      "result": "name_not_found_on_official_commands_page"
+    },
+    {
+      "entity_type": "command",
+      "entity_name": "Trivia",
+      "field": "core_fields",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Trivia",
+      "crosscheck_source": "https://dankmemer.lol/commands",
+      "result": "name_not_found_on_official_commands_page"
+    },
+    {
+      "entity_type": "command",
+      "entity_name": "Usage",
+      "field": "core_fields",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Usage",
+      "crosscheck_source": "https://dankmemer.lol/commands",
+      "result": "name_not_found_on_official_commands_page"
+    },
+    {
+      "entity_type": "command",
+      "entity_name": "Use",
+      "field": "core_fields",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Use",
+      "crosscheck_source": "https://dankmemer.lol/commands",
+      "result": "name_found_on_official_commands_page"
+    },
+    {
+      "entity_type": "command",
+      "entity_name": "Vacation",
+      "field": "core_fields",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Vacation",
+      "crosscheck_source": "https://dankmemer.lol/commands",
+      "result": "name_not_found_on_official_commands_page"
+    },
+    {
+      "entity_type": "command",
+      "entity_name": "Vote",
+      "field": "core_fields",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Voting",
+      "crosscheck_source": "https://dankmemer.lol/commands",
+      "result": "name_not_found_on_official_commands_page"
+    },
+    {
+      "entity_type": "command",
+      "entity_name": "Wager",
+      "field": "core_fields",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Wager",
+      "crosscheck_source": "https://dankmemer.lol/commands",
+      "result": "name_not_found_on_official_commands_page"
+    },
+    {
+      "entity_type": "command",
+      "entity_name": "Weekly",
+      "field": "core_fields",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Weekly",
+      "crosscheck_source": "https://dankmemer.lol/commands",
+      "result": "name_not_found_on_official_commands_page"
+    },
+    {
+      "entity_type": "command",
+      "entity_name": "Withdraw",
+      "field": "core_fields",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Withdraw",
+      "crosscheck_source": "https://dankmemer.lol/commands",
+      "result": "name_not_found_on_official_commands_page"
+    },
+    {
+      "entity_type": "command",
+      "entity_name": "Work",
+      "field": "core_fields",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Work",
+      "crosscheck_source": "https://dankmemer.lol/commands",
+      "result": "name_not_found_on_official_commands_page"
+    },
+    {
+      "entity_type": "command",
+      "entity_name": "Xkcd",
+      "field": "core_fields",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Xkcd",
+      "crosscheck_source": "https://dankmemer.lol/commands",
+      "result": "name_not_found_on_official_commands_page"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "A plus",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/A_plus",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Advarsky's Shrimp Tank",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Advarsky's_Shrimp_Tank",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Adventure Compass",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Adventure_Compass",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Adventure Ticket",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Adventure_Ticket",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Adventure Voucher",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Adventure_Voucher",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Aetheryx' Flower",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Aetheryx'_Flower",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Aha's Pitcher Plant",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Aha's_Pitcher_Plant",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Aiphey's Gemstone",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Aiphey's_Gemstone",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Alcohol",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Alcohol",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Alien Sample",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Alien_Sample",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Ammo",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Ammo",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Ant",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Ant",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Anti-Rob Pack",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Anti-Rob_Pack",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Apple",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Apple",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Apron",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Apron",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Armpit Hair",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Armpit_Hair",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Australia Adventure Box",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Australia_Adventure_Box",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Baby",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Baby",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Badosz's Card",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Badosz's_Card",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Bait Box",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Bait_Box",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Ban Hammer",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Ban_Hammer",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Bank Note",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Bank_Note",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Barracuda",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Barracuda",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Barrel of Sludge",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Barrel_of_Sludge",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Beaker of sus fluid",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Beaker_of_sus_fluid",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Bean",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Bean",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Bean Mp3 Player",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Bean_Mp3_Player",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Bean Seeds",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Bean_Seeds",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Berries and Cream",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Berries_and_Cream",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Binary",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Binary",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Birthday Cake",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Birthday_Cake",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Black Hole",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Black_Hole",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Blob",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Blob",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Blue Plastic Bits",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Blue_Plastic_Bits",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Blue's Plane",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Blue's_Plane",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Boar",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Boar",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Bolt Cutters",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Bolt_Cutters",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Bottle of Whiskey",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Bottle_of_Whiskey",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Box Box",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Box_Box",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Box of Sand",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Box_of_Sand",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Boxed Chocolates",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Boxed_Chocolates",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Broccoli",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Broccoli",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Broccoli Seeds",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Broccoli_Seeds",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Broom",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Broom",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Bundle Box",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Bundle_Box",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Cactus",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Cactus",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Caipirinha",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Caipirinha",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Camera",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Camera",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Candy",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Candy",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Candy Cane",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Candy_Cane",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Candy Corn",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Candy_Corn",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Carrot",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Carrot",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Carrot Seeds",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Carrot_Seeds",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Cell Phone",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Cell_Phone",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Chet's USB",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Chet's_USB",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Chill Pill",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Chill_Pill",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Chocolate Cake",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Chocolate_Cake",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Christmas Gift",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Christmas_Gift",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Christmas Tree",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Christmas_Tree",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Coin Bomb",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Coin_Bomb",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Coin Nuke",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Coin_Nuke",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Coin Voucher",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Coin_Voucher",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Cookie",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Cookie",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Corn Knife",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Corn_Knife",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Corn Seeds",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Corn_Seeds",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Corncob",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Corncob",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Corndog",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Corndog",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Cowboy Boots",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Cowboy_Boots",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Cowboy Hat",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Cowboy_Hat",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Credit Card",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Credit_Card",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Crunchy Taco",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Crunchy_Taco",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Cupid's Big Toe",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Cupid's_Big_Toe",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Cursed Pepe",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Cursed_Pepe",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Daily Box",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Daily_Box",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Dank Box",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Dank_Box",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Deer",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Deer",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Designer Hoodie",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Designer_Hoodie",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Developer Box",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Developer_Box",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Developer Items",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Developer_Items",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Diamond",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Diamond",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Digging Trophy",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Digging_Trophy",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Dragon",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Dragon",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Duck",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Duck",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Duct Tape",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Duct_Tape",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Echidna",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Echidna",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Ectoplasm",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Ectoplasm",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Electrifying Zing",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Electrifying_Zing",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Elf On The Shelf",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Elf_On_The_Shelf",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Embalming Fluid",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Embalming_Fluid",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Empowered Fart Bottle",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Empowered_Fart_Bottle",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Enchanted Badosz's Card",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Enchanted_Badosz's_Card",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Energy Drink",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Energy_Drink",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Engagement Ring",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Engagement_Ring",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Exclusive Gems Box",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Exclusive_Gems_Box",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Fake ID",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Fake_ID",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Farm Processed Goods",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Farm_Processed_Goods",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Fart In A Bottle",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Fart_In_A_Bottle",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Fertilizer Bag",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Fertilizer_Bag",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Fidget Spinner",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Fidget_Spinner",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Fierce Fang Fare",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Fierce_Fang_Fare",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Fish Tackle Box",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Fish_Tackle_Box",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Fishing Trophy",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Fishing_Trophy",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Fool's Notif",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Fool's_Notif",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Fossil",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Fossil",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Freemium Ad",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Freemium_Ad",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Fresh Bread",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Fresh_Bread",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Friend's Gift",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Friend's_Gift",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Garbage",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Garbage",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Gift Box",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Gift_Box",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "God Box",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/God_Box",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Golden Coins",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Golden_Coins",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Golden Corndog",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Golden_Corndog",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Golden Nugget",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Golden_Nugget",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Golden Plastic Bits",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Golden_Plastic_Bits",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Grass",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Grass",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Gravestone",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Gravestone",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Green Screen",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Green_Screen",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Grind Pack",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Grind_Pack",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Grub Pail",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Grub_Pail",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Headphones",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Headphones",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Hoe",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Hoe",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Holiday Stocking",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Holiday_Stocking",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Holy Badosz's Bread",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Holy_Badosz's_Bread",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Holy Water",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Holy_Water",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Hunting Rifle",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Hunting_Rifle",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Hunting Trophy",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Hunting_Trophy",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Inflated Delicacy",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Inflated_Delicacy",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Jacky o' Lanty",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Jacky_o'_Lanty",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Jar of Singularity",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Jar_Of_Singularity",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Junk",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Junk",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Kable's Sunglasses",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Kable's_Sunglasses",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Kam's Sticks",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Kam's_Sticks",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Keyboard",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Keyboard",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Ladybug",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Ladybug",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Landmine",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Landmine",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Laptop",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Laptop",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Lasso",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Lasso",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Law Degree",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Law_Degree",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Life Saver",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Life_Saver",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Like Button",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Like_Button",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Literally a Tree",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Literally_a_Tree",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Literally Karen",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Literally_Karen",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Lotus Flower",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Lotus_Flower",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Lotus Seeds",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Lotus_Seeds",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Lucky Horseshoe",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Lucky_Horseshoe",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Melmsie's Banana",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Melmsie's_Banana",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Melmsie's Beard",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Melmsie's_Beard",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Membership Box",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Membership_Box",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Membership Pack",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Membership_Pack",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Meme Box",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Meme_Box",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Meme pills",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Meme_pills",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Menorah",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Menorah",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Metal Pipe",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Metal_Pipe",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Meteorite",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Meteorite",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Microphone",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Microphone",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Mistletoe",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Mistletoe",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Mole Man",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Mole_Man",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Motivational Poster",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Motivational_Poster",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Mouse",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Mouse",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Multi Colored Plastic Bits",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Multi_Colored_Plastic_Bits",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Musical Note",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Musical_Note",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "New Player Pack",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/New_Player_Pack",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "New Years Popper",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/New_Years_Popper",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Normie Box",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Normie_Box",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Odd Eye",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Odd_Eye",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Old Box",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Old_Box",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Old Cowboy Revolver",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Old_Cowboy_Revolver",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Orange Plastic Bits",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Orange_Plastic_Bits",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Ornament",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Ornament",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Out West Adventure Box",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Out_West_Adventure_Box",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Padlock",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Padlock",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Pepe Box",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Pepe_Box",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Pepe Coin",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Pepe_Coin",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Pepe Crown",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Pepe_Crown",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Pepe Medal",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Pepe_Medal",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Pepe Ribbon",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Pepe_Ribbon",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Pepe Ring",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Pepe_Ring",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Pepe Statue",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Pepe_Statue",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Pepe Sus",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Pepe_Sus",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Pepe Trophy",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Pepe_Trophy",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Pet Collar",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Pet_Collar",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Pet Feces",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Pet_Feces",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Pet Food",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Pet_Food",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Pet Saddle",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Pet_Saddle",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Pink Plastic Bits",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Pink_Plastic_Bits",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Pink Rubber Ducky",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Pink_Rubber_Ducky",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Pink Sludge Monster",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Pink_Sludge_Monster",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Pizza Slice",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Pizza_Slice",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Plastic Bag",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Plastic_Bag",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Plastic Box",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Plastic_Box",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Police Badge",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Police_Badge",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Postcard",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Postcard",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Potato Seeds",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Potato_Seeds",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Potato ☭",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Potato_☭",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Prestige Coin",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Prestige_Coin",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Prestige Pack",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Prestige_Pack",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Prismatic Delight",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Prismatic_Delight",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Purple Plastic Bits",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Purple_Plastic_Bits",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Puzzle Key",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Puzzle_Key",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Rabbit",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Rabbit",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Rare Butterfly",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Rare_Butterfly",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Rare Pepe",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Rare_Pepe",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Reversal Card",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Reversal_Card",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Ring Light",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Ring_Light",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Robbers Mask",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Robbers_Mask",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Robbers Wishlist",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Robbers_Wishlist",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Royal Scepter",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Royal_Scepter",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Rusty Machine",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Rusty_Machine",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Sanic Hot Dog",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Sanic_Hot_Dog",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Santa's Bag",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Santa's_Bag",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Santa's Hat",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Santa's_Hat",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "School Urinal",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/School_Urinal",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Season Box",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Season_Box",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Seaweed",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Seaweed",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Shooting Star",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Shooting_Star",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Shop Coupon",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Shop_Coupon",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Shovel",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Shovel",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Shredded Cheese",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Shredded_Cheese",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Skunk",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Skunk",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Snowball",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Snowball",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Snowflake",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Snowflake",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Soggy Boots",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Soggy_Boots",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Soggy Plant Clump",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Soggy_Plant_Clump",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Sound Card",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Sound_Card",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Space Adventure Box",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Space_Adventure_Box",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Spider",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Spider",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Spooky Mask",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Spooky_Mask",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Squishy Paw",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Squishy_Paw",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Stack of Cash",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Stack_of_Cash",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Star Fragment",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Star_Fragment",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Stickbug",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Stickbug",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Stolen Amulet",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Stolen_Amulet",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Stonk Coin",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Stonk_Coin",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Stonk Machine",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Stonk_Machine",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Strawberry Shake",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Strawberry_Shake",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Streak Freeze",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Streak_Freeze",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Sugar Skull",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Sugar_Skull",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Sunbear's D20",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Sunbear's_D20",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Sunken Treasure",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Sunken_Treasure",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Swordfish",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Swordfish",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Tentacled Temptation",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Tentacled_Temptation",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "The Letter",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/The_Letter",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "The Megaphone",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/The_Megaphone",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Tidepod",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Tidepod",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Tip Jar",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Tip_Jar",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Toilet Paper",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Toilet_Paper",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Tool Box",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Tool_Box",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Townie's Eyes",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Townie's_Eyes",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Trash",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Trash",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Treasure Map",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Treasure_Map",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Trivia Trophy",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Trivia_Trophy",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Tumbleweed",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Tumbleweed",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Universe Box",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Universe_Box",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Used Diaper",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Used_Diaper",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Vacation Box",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Vacation_Box",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Vaccine",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Vaccine",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Vacuum",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Vacuum",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Voodoo Doll",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Voodoo_Doll",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Vote Pack",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Vote_Pack",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Water Bucket",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Water_Bucket",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Watering Can",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Watering_Can",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Watermelon",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Watermelon",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Watermelon Seeds",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Watermelon_Seeds",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Wedding Gift",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Wedding_Gift",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Weet's Donut",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Weet's_Donut",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Winning Lottery Ticket",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Winning_Lottery_Ticket",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Work Box",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Work_Box",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Worm",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Worm",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Zara's Pirate Sword",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Zara's_Pirate_Sword",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "Zig's Capybara",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/Zig's_Capybara",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    },
+    {
+      "entity_type": "item",
+      "entity_name": "ZomB's ZomBee",
+      "field": "prices_and_metadata",
+      "primary_source": "https://dank-memer.fandom.com/wiki/ZomB's_ZomBee",
+      "crosscheck_source": null,
+      "result": "fandom_primary_no_public_single_value_crosscheck_available"
+    }
+  ],
+  "summary": {
+    "command_count": 71,
+    "item_count": 271,
+    "relationship_count": 446,
+    "null_field_stats": {
+      "commands_missing_usage": 10,
+      "commands_missing_cooldown_regular": 27,
+      "items_missing_buy_price": 252,
+      "items_missing_sell_price": 132,
+      "items_missing_market_price": 98
+    }
+  }
+}

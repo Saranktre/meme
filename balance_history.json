@@ -1,0 +1,614 @@
+[
+  {
+    "timestamp_utc": "2026-03-04T08:09:44Z",
+    "message_id": "1478665851820445777",
+    "channel_id": "1478638019643834371",
+    "guild_id": "",
+    "title": "",
+    "author_name": "",
+    "description": "",
+    "cash": 6612566,
+    "bank_current": 0,
+    "bank_max": 65000,
+    "parsed_lines": [
+      {
+        "line": "-# Global Rank: #375,680",
+        "values": [
+          375680
+        ]
+      },
+      {
+        "line": "<:Coin:1105833876032606350> 6,612,566",
+        "values": [
+          6612566
+        ]
+      },
+      {
+        "line": "<:Bank:1070046716096688218> 0 / 65,000",
+        "values": [
+          0,
+          65000
+        ]
+      },
+      {
+        "line": "<:SkinFragments:1060272407471984710> 0",
+        "values": [
+          0
+        ]
+      },
+      {
+        "line": "<:FishToken:1157677856596435086> 0",
+        "values": [
+          0
+        ]
+      },
+      {
+        "line": "<a:GemsAnimated:1123688361765372058> [0](https://dankmemer.lol/store)",
+        "values": [
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "timestamp_utc": "2026-03-04T08:17:38Z",
+    "message_id": "1478667836670083072",
+    "channel_id": "1478638019643834371",
+    "guild_id": "",
+    "title": "",
+    "author_name": "",
+    "description": "",
+    "cash": 6612566,
+    "bank_current": 0,
+    "bank_max": 65000,
+    "parsed_lines": [
+      {
+        "line": "-# Global Rank: #375,682",
+        "values": [
+          375682
+        ]
+      },
+      {
+        "line": "<:Coin:1105833876032606350> 6,612,566",
+        "values": [
+          6612566
+        ]
+      },
+      {
+        "line": "<:Bank:1070046716096688218> 0 / 65,000",
+        "values": [
+          0,
+          65000
+        ]
+      },
+      {
+        "line": "<:SkinFragments:1060272407471984710> 0",
+        "values": [
+          0
+        ]
+      },
+      {
+        "line": "<:FishToken:1157677856596435086> 0",
+        "values": [
+          0
+        ]
+      },
+      {
+        "line": "<a:GemsAnimated:1123688361765372058> [0](https://dankmemer.lol/store)",
+        "values": [
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "timestamp_utc": "2026-03-04T08:20:25Z",
+    "message_id": "1478668538779537478",
+    "channel_id": "1478638019643834371",
+    "guild_id": "",
+    "title": "",
+    "author_name": "",
+    "description": "",
+    "cash": 6620066,
+    "bank_current": 0,
+    "bank_max": 65000,
+    "parsed_lines": [
+      {
+        "line": "-# Global Rank: #375,602",
+        "values": [
+          375602
+        ]
+      },
+      {
+        "line": "<:Coin:1105833876032606350> 6,620,066",
+        "values": [
+          6620066
+        ]
+      },
+      {
+        "line": "<:Bank:1070046716096688218> 0 / 65,000",
+        "values": [
+          0,
+          65000
+        ]
+      },
+      {
+        "line": "<:SkinFragments:1060272407471984710> 0",
+        "values": [
+          0
+        ]
+      },
+      {
+        "line": "<:FishToken:1157677856596435086> 0",
+        "values": [
+          0
+        ]
+      },
+      {
+        "line": "<a:GemsAnimated:1123688361765372058> [0](https://dankmemer.lol/store)",
+        "values": [
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "timestamp_utc": "2026-03-04T08:24:58Z",
+    "message_id": "1478669685070237796",
+    "channel_id": "1478638019643834371",
+    "guild_id": "",
+    "title": "",
+    "author_name": "",
+    "description": "",
+    "cash": 6627566,
+    "bank_current": 0,
+    "bank_max": 65000,
+    "parsed_lines": [
+      {
+        "line": "-# Global Rank: #375,529",
+        "values": [
+          375529
+        ]
+      },
+      {
+        "line": "<:Coin:1105833876032606350> 6,627,566",
+        "values": [
+          6627566
+        ]
+      },
+      {
+        "line": "<:Bank:1070046716096688218> 0 / 65,000",
+        "values": [
+          0,
+          65000
+        ]
+      },
+      {
+        "line": "<:SkinFragments:1060272407471984710> 0",
+        "values": [
+          0
+        ]
+      },
+      {
+        "line": "<:FishToken:1157677856596435086> 0",
+        "values": [
+          0
+        ]
+      },
+      {
+        "line": "<a:GemsAnimated:1123688361765372058> [0](https://dankmemer.lol/store)",
+        "values": [
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "timestamp_utc": "2026-03-04T10:06:07Z",
+    "message_id": "1478695138719961189",
+    "channel_id": "1478638019643834371",
+    "guild_id": "",
+    "title": "",
+    "author_name": "",
+    "description": "",
+    "cash": 6387165,
+    "bank_current": 0,
+    "bank_max": 80000,
+    "parsed_lines": [
+      {
+        "line": "-# Global Rank: #363,197",
+        "values": [
+          363197
+        ]
+      },
+      {
+        "line": "<:Coin:1105833876032606350> 6,387,165",
+        "values": [
+          6387165
+        ]
+      },
+      {
+        "line": "<:Bank:1070046716096688218> 0 / 80,000",
+        "values": [
+          0,
+          80000
+        ]
+      },
+      {
+        "line": "<:SkinFragments:1060272407471984710> 0",
+        "values": [
+          0
+        ]
+      },
+      {
+        "line": "<:FishToken:1157677856596435086> 0",
+        "values": [
+          0
+        ]
+      },
+      {
+        "line": "<a:GemsAnimated:1123688361765372058> [0](https://dankmemer.lol/store)",
+        "values": [
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "timestamp_utc": "2026-03-04T10:18:27Z",
+    "message_id": "1478698243822190615",
+    "channel_id": "1478638019643834371",
+    "guild_id": "",
+    "title": "",
+    "author_name": "",
+    "description": "",
+    "cash": 6410117,
+    "bank_current": 0,
+    "bank_max": 95000,
+    "parsed_lines": [
+      {
+        "line": "-# Global Rank: #362,511",
+        "values": [
+          362511
+        ]
+      },
+      {
+        "line": "<:Coin:1105833876032606350> 6,410,117",
+        "values": [
+          6410117
+        ]
+      },
+      {
+        "line": "<:Bank:1070046716096688218> 0 / 95,000",
+        "values": [
+          0,
+          95000
+        ]
+      },
+      {
+        "line": "<:SkinFragments:1060272407471984710> 0",
+        "values": [
+          0
+        ]
+      },
+      {
+        "line": "<:FishToken:1157677856596435086> 0",
+        "values": [
+          0
+        ]
+      },
+      {
+        "line": "<a:GemsAnimated:1123688361765372058> [0](https://dankmemer.lol/store)",
+        "values": [
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "timestamp_utc": "2026-03-04T10:59:15Z",
+    "message_id": "1478708509557264529",
+    "channel_id": "1478638019643834371",
+    "guild_id": "",
+    "title": "",
+    "author_name": "",
+    "description": "",
+    "cash": 6471271,
+    "bank_current": 0,
+    "bank_max": 95000,
+    "parsed_lines": [
+      {
+        "line": "-# Global Rank: #363,423",
+        "values": [
+          363423
+        ]
+      },
+      {
+        "line": "<:Coin:1105833876032606350> 6,471,271",
+        "values": [
+          6471271
+        ]
+      },
+      {
+        "line": "<:Bank:1070046716096688218> 0 / 95,000",
+        "values": [
+          0,
+          95000
+        ]
+      },
+      {
+        "line": "<:SkinFragments:1060272407471984710> 0",
+        "values": [
+          0
+        ]
+      },
+      {
+        "line": "<:FishToken:1157677856596435086> 0",
+        "values": [
+          0
+        ]
+      },
+      {
+        "line": "<a:GemsAnimated:1123688361765372058> [0](https://dankmemer.lol/store)",
+        "values": [
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "timestamp_utc": "2026-03-04T11:33:28Z",
+    "message_id": "1478717118496378890",
+    "channel_id": "1478638019643834371",
+    "guild_id": "",
+    "title": "",
+    "author_name": "",
+    "description": "",
+    "cash": 9316215,
+    "bank_current": 0,
+    "bank_max": 140000,
+    "parsed_lines": [
+      {
+        "line": "-# Global Rank: #332,766",
+        "values": [
+          332766
+        ]
+      },
+      {
+        "line": "<:Coin:1105833876032606350> 9,316,215",
+        "values": [
+          9316215
+        ]
+      },
+      {
+        "line": "<:Bank:1070046716096688218> 0 / 140,000",
+        "values": [
+          0,
+          140000
+        ]
+      },
+      {
+        "line": "<:SkinFragments:1060272407471984710> 0",
+        "values": [
+          0
+        ]
+      },
+      {
+        "line": "<:FishToken:1157677856596435086> 0",
+        "values": [
+          0
+        ]
+      },
+      {
+        "line": "<a:GemsAnimated:1123688361765372058> [0](https://dankmemer.lol/store)",
+        "values": [
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "timestamp_utc": "2026-03-04T11:35:40Z",
+    "message_id": "1478717674501570645",
+    "channel_id": "1478638019643834371",
+    "guild_id": "",
+    "title": "",
+    "author_name": "",
+    "description": "",
+    "cash": 9330283,
+    "bank_current": 0,
+    "bank_max": 140000,
+    "parsed_lines": [
+      {
+        "line": "-# Global Rank: #332,654",
+        "values": [
+          332654
+        ]
+      },
+      {
+        "line": "<:Coin:1105833876032606350> 9,330,283",
+        "values": [
+          9330283
+        ]
+      },
+      {
+        "line": "<:Bank:1070046716096688218> 0 / 140,000",
+        "values": [
+          0,
+          140000
+        ]
+      },
+      {
+        "line": "<:SkinFragments:1060272407471984710> 0",
+        "values": [
+          0
+        ]
+      },
+      {
+        "line": "<:FishToken:1157677856596435086> 0",
+        "values": [
+          0
+        ]
+      },
+      {
+        "line": "<a:GemsAnimated:1123688361765372058> [0](https://dankmemer.lol/store)",
+        "values": [
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "timestamp_utc": "2026-03-04T11:41:43Z",
+    "message_id": "1478719197113618544",
+    "channel_id": "1478638019643834371",
+    "guild_id": "",
+    "title": "",
+    "author_name": "",
+    "description": "",
+    "cash": 9361073,
+    "bank_current": 0,
+    "bank_max": 140000,
+    "parsed_lines": [
+      {
+        "line": "-# Global Rank: #331,825",
+        "values": [
+          331825
+        ]
+      },
+      {
+        "line": "<:Coin:1105833876032606350> 9,361,073",
+        "values": [
+          9361073
+        ]
+      },
+      {
+        "line": "<:Bank:1070046716096688218> 0 / 140,000",
+        "values": [
+          0,
+          140000
+        ]
+      },
+      {
+        "line": "<:SkinFragments:1060272407471984710> 0",
+        "values": [
+          0
+        ]
+      },
+      {
+        "line": "<:FishToken:1157677856596435086> 0",
+        "values": [
+          0
+        ]
+      },
+      {
+        "line": "<a:GemsAnimated:1123688361765372058> [0](https://dankmemer.lol/store)",
+        "values": [
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "timestamp_utc": "2026-03-04T11:44:03Z",
+    "message_id": "1478719785645903994",
+    "channel_id": "754476152210587758",
+    "guild_id": "",
+    "title": "",
+    "author_name": "",
+    "description": "",
+    "cash": 9361073,
+    "bank_current": 0,
+    "bank_max": 140000,
+    "parsed_lines": [
+      {
+        "line": "-# Global Rank: #331,825",
+        "values": [
+          331825
+        ]
+      },
+      {
+        "line": "<:Coin:1105833876032606350> 9,361,073",
+        "values": [
+          9361073
+        ]
+      },
+      {
+        "line": "<:Bank:1070046716096688218> 0 / 140,000",
+        "values": [
+          0,
+          140000
+        ]
+      },
+      {
+        "line": "<:SkinFragments:1060272407471984710> 0",
+        "values": [
+          0
+        ]
+      },
+      {
+        "line": "<:FishToken:1157677856596435086> 0",
+        "values": [
+          0
+        ]
+      },
+      {
+        "line": "<a:GemsAnimated:1123688361765372058> [0](https://dankmemer.lol/store)",
+        "values": [
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "timestamp_utc": "2026-03-04T11:47:11Z",
+    "message_id": "1478720574703534132",
+    "channel_id": "1478638019643834371",
+    "guild_id": "",
+    "title": "",
+    "author_name": "",
+    "description": "",
+    "cash": 5572173,
+    "bank_current": 0,
+    "bank_max": 140000,
+    "parsed_lines": [
+      {
+        "line": "-# Global Rank: #350,158",
+        "values": [
+          350158
+        ]
+      },
+      {
+        "line": "<:Coin:1105833876032606350> 5,572,173",
+        "values": [
+          5572173
+        ]
+      },
+      {
+        "line": "<:Bank:1070046716096688218> 0 / 140,000",
+        "values": [
+          0,
+          140000
+        ]
+      },
+      {
+        "line": "<:SkinFragments:1060272407471984710> 0",
+        "values": [
+          0
+        ]
+      },
+      {
+        "line": "<:FishToken:1157677856596435086> 0",
+        "values": [
+          0
+        ]
+      },
+      {
+        "line": "<a:GemsAnimated:1123688361765372058> [0](https://dankmemer.lol/store)",
+        "values": [
+          0
+        ]
+      }
+    ]
+  }
+]

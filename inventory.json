@@ -1,0 +1,174 @@
+{
+  "timestamp_utc": "2026-03-04T11:47:06Z",
+  "channel_id": "1478638019643834371",
+  "guild_id": "1478638019643834368",
+  "command_message_id": "1478720531099549831",
+  "reply_message_id": "1478720532344995922",
+  "total_pages_collected": 3,
+  "pages": [
+    {
+      "page": 1,
+      "total_pages": 3,
+      "items": [
+        {
+          "name": "Adventure Ticket",
+          "count": 2,
+          "raw_line": "**<:AdventureTicket:934112100970807336> Adventure Ticket** \u2500 2"
+        },
+        {
+          "name": "Ant",
+          "count": 9,
+          "raw_line": "**<:Ant:864220608865763378> Ant** \u2500 9"
+        },
+        {
+          "name": "Anti-Rob Pack",
+          "count": 1,
+          "raw_line": "**<:AntiRobPack:873172443462791200> Anti-Rob Pack** \u2500 1"
+        },
+        {
+          "name": "Apple",
+          "count": 2,
+          "raw_line": "**<:Apple:887000049266069575> Apple** \u2500 2"
+        },
+        {
+          "name": "Barrel of Sludge",
+          "count": 1,
+          "raw_line": "**<a:BarrelofSludgeIS:1435618529213812746> Barrel of Sludge** \u2500 1"
+        },
+        {
+          "name": "Bottle of Whiskey",
+          "count": 1,
+          "raw_line": "**<:BottleOfWhiskey:978747427983085700> Bottle of Whiskey** \u2500 1"
+        },
+        {
+          "name": "Broom",
+          "count": 1,
+          "raw_line": "**<:Broom:892546413773344889> Broom** \u2500 1"
+        },
+        {
+          "name": "Camera",
+          "count": 1,
+          "raw_line": "**<:Camera:903730591294439496> Camera** \u2500 1"
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "total_pages": 3,
+      "items": [
+        {
+          "name": "Cell Phone",
+          "count": 1,
+          "raw_line": "**<:phone:830509316632346625> Cell Phone** \u2500 1"
+        },
+        {
+          "name": "Cookie",
+          "count": 2,
+          "raw_line": "**<:Cookie:981318260463136778> Cookie** \u2500 2"
+        },
+        {
+          "name": "Daily Box",
+          "count": 1,
+          "raw_line": "**<a:DailyBoxClosed:861390900219478037> Daily Box** \u2500 1"
+        },
+        {
+          "name": "Fossil",
+          "count": 1,
+          "raw_line": "**<:Fossil:921790077393338378> Fossil** \u2500 1"
+        },
+        {
+          "name": "Grind Pack",
+          "count": 1,
+          "raw_line": "**<:GrindPack:873172443685064744> Grind Pack** \u2500 1"
+        },
+        {
+          "name": "Hunting Rifle",
+          "count": 20,
+          "raw_line": "**<:LowRifle:868286178070261760> Hunting Rifle** \u2500 20"
+        },
+        {
+          "name": "Life Saver",
+          "count": 54,
+          "raw_line": "**<a:LifeSaver:935147848977219635> Life Saver** \u2500 54"
+        },
+        {
+          "name": "Lucky Horseshoe",
+          "count": 1,
+          "raw_line": "**<:LuckyHorseshoe:986396363707281468> Lucky Horseshoe** \u2500 1"
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "total_pages": 3,
+      "items": [
+        {
+          "name": "New Player Pack",
+          "count": 2,
+          "raw_line": "**<:NewPlayerPack:873172443529891871> New Player Pack** \u2500 2"
+        },
+        {
+          "name": "Padlock",
+          "count": 3,
+          "raw_line": "**<:padlock:830509316900651059> Padlock** \u2500 3"
+        },
+        {
+          "name": "Potato Seeds",
+          "count": 2,
+          "raw_line": "**<:PotatoCrate:997302171110481960> Potato Seeds** \u2500 2"
+        },
+        {
+          "name": "Rabbit",
+          "count": 1,
+          "raw_line": "**<:Rabbit:1166914475614539777> Rabbit** \u2500 1"
+        },
+        {
+          "name": "Shovel",
+          "count": 20,
+          "raw_line": "**<:IronShovel:868263822035669002> Shovel** \u2500 20"
+        },
+        {
+          "name": "Stickbug",
+          "count": 2,
+          "raw_line": "**<a:StickBug:864568819795755038> Stickbug** \u2500 2"
+        },
+        {
+          "name": "Vacuum",
+          "count": 1,
+          "raw_line": "**<:Vacuum:892807936949235732> Vacuum** \u2500 1"
+        },
+        {
+          "name": "Worm",
+          "count": 5,
+          "raw_line": "**<:Worm:864261394920898600> Worm** \u2500 5"
+        }
+      ]
+    }
+  ],
+  "item_totals": {
+    "Adventure Ticket": 2,
+    "Ant": 9,
+    "Anti-Rob Pack": 1,
+    "Apple": 2,
+    "Barrel of Sludge": 1,
+    "Bottle of Whiskey": 1,
+    "Broom": 1,
+    "Camera": 1,
+    "Cell Phone": 1,
+    "Cookie": 2,
+    "Daily Box": 1,
+    "Fossil": 1,
+    "Grind Pack": 1,
+    "Hunting Rifle": 20,
+    "Life Saver": 54,
+    "Lucky Horseshoe": 1,
+    "New Player Pack": 2,
+    "Padlock": 3,
+    "Potato Seeds": 2,
+    "Rabbit": 1,
+    "Shovel": 20,
+    "Stickbug": 2,
+    "Vacuum": 1,
+    "Worm": 5
+  }
+}
